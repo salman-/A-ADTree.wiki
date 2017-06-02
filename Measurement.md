@@ -65,8 +65,8 @@ Therefore, we have the following metrics:
 
 The [OCTAVE](http://www.informit.com/articles/article.aspx?p=28469&seqNum=6) is a method to evaluate the likelihood of a risk qualitatively.
 
- ## Capabilities
-Explains the level of skills of threat agent in working with technologies, that may use in the attack
+ ## Qualitative OCTAVE
+considers the **number of times that an attack may happen** during the last five years
 
 | Qualitative Value  | Defenition                                 | Quantitative Value | 
 | -------------------| ------------------------------------------ |------------------- |
@@ -74,4 +74,14 @@ Explains the level of skills of threat agent in working with technologies, that 
 | High               | 6 - 15 times in last 5 years               | 70%                |
 | Medium             | Five times in last 5 years                 | 50%                |
 | Low                | Three or four times in the last 5 years    | 20%                |
-| Very Low           | Zero, one or two times in the last 5 years | 4                  |
+| Very Low           | Zero, one or two times in the last 5 years | 10%                |
+
+We define a historical data to count these number of attacks, and based on the 
+
+![Historical data structure](https://cloud.githubusercontent.com/assets/4312244/26718357/6ae11e86-4789-11e7-8438-b14273c49f42.png)
+
+The OCTAVE evaluates the likelihood of the risk subjectively, therefore in order to make the prediction more precise, we used the conditional probability to evaluate the risk:![](https://cloud.githubusercontent.com/assets/4312244/26718800/d3356eb4-478a-11e7-803b-ca07cf93920e.jpg)
+
+## How does the profile of threat agent affects the likelihood of the risk?
+
+We use the coefficient of a threat agent to scale the likelihood of the risk based on threat agent, by multiplication of it into the obtained conditional probabilities.
