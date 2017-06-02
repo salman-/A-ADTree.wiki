@@ -10,7 +10,7 @@ The ADTree is a top-down approach to show how a threat agent chooses his actions
 
 During this approach, the threat agent may try to perform an attack on different assets. The ADTree does not provide any kind of information about the assets, and their values to the companies.Also, there is a need to manage the vulnerabilities on these assets. In this way, we can evaluate the priority of vulnerability based on the cost of damage of each vulnerability. Additionally, the current ADTree does not distinguish between different threat agent who performs the attacks. But, we know that the success of attack could somehow depend on the abilities of the threat agent. 
 
-Not measure
+Also, current ADTree does not measure
 * Likelihood of a risk is not evaluated
 * Effect of countermeasure
 
