@@ -8,7 +8,7 @@ The tool is implemented based on the [ADTool](https://github.com/tahti/ADTool2) 
 
 * Junit
 
-* NetBeans
+* NetBeans8.2
 
 * Maven
 
