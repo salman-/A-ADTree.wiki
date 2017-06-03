@@ -10,7 +10,7 @@ The tool is implemented based on the [ADTool](https://github.com/tahti/ADTool2) 
 
 * NetBeans
 
-*Maven
+* Maven
 
 
 The complete video of the tutorial in the [Youtube](https://www.youtube.com/watch?v=hZsoO_uN_Hc&feature=youtu.be).
