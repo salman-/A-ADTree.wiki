@@ -31,5 +31,5 @@ The below table shows the comparison between the potentiality of ADTree, and A-A
 
 
 
-
+This project has been done as a master thesis at the University of Tartu. The complete thesis can be found [here](https://comserv.cs.ut.ee/home/files/Lashkarara_softwareengineering_2017.pdf?study=ATILoputoo&reference=8762E33F0FF55E8E65DE28C8C5CA31E7F4285F2E).
 
