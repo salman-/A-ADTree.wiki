@@ -27,5 +27,9 @@ A-ADTree is a project based on Attack-Defense Tree, but we added the asset, vuln
 * A tool is developed to show how the A-ADTree works
  
 
+The below table shows the comparison between the potentiality of ADTree, and A-ADTree![A-ADTree vs ADTree](https://cloud.githubusercontent.com/assets/4312244/26752247/23a14034-4854-11e7-8480-1dfc4180025c.png)
+
+
+
 
 
